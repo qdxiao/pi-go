@@ -3,8 +3,8 @@ module github.com/qdxiao/pi-go/tests/adapters/gormstore
 go 1.23.7
 
 require (
-	github.com/qdxiao/pi-go v0.0.0
-	github.com/qdxiao/pi-go/adapters/gormstore v0.0.0
+	github.com/qdxiao/pi-go v1.0.0-rc.1
+	github.com/qdxiao/pi-go/adapters/gormstore v1.0.0-rc.1
 	gorm.io/gorm v1.31.2
 )
 

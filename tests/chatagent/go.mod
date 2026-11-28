@@ -3,10 +3,10 @@ module github.com/qdxiao/pi-go/tests/chatagent
 go 1.23.7
 
 require (
-	github.com/qdxiao/pi-go v0.0.0
-	github.com/qdxiao/pi-go/adapters/chatcompletions v0.0.0
-	github.com/qdxiao/pi-go/adapters/gormstore v0.0.0
-	github.com/qdxiao/pi-go/adapters/jsonschema v0.0.0
+	github.com/qdxiao/pi-go v1.0.0-rc.1
+	github.com/qdxiao/pi-go/adapters/chatcompletions v1.0.0-rc.1
+	github.com/qdxiao/pi-go/adapters/gormstore v1.0.0-rc.1
+	github.com/qdxiao/pi-go/adapters/jsonschema v1.0.0-rc.1
 	golang.org/x/net v0.33.0
 )
 
