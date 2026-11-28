@@ -1,0 +1,1162 @@
+{
+  "Name": "memory-tooltrue-model5000ms",
+  "Platform": "darwin/arm64",
+  "GoVersion": "go1.23.7",
+  "StartedAt": "2026-11-01T13:43:38Z",
+  "Sessions": 5000,
+  "GoMaxProcs": 4,
+  "InputBytes": 2048,
+  "ResponseBytes": 1024,
+  "ToolResultBytes": 512,
+  "ModelDelayMS": 5000,
+  "ToolDelayMS": 200,
+  "MemoryTargetGiB": 6,
+  "HardCPULimit": false,
+  "HardMemoryLimit": false,
+  "Completed": 5000,
+  "Failed": 0,
+  "ErrorCounts": {},
+  "DurationSeconds": 14.078341208,
+  "RunsPerSecond": 355.15547791658554,
+  "P50MS": 13687.01,
+  "P95MS": 14066.644,
+  "P99MS": 14071.747,
+  "MaxMS": 14076.853,
+  "CPUSeconds": 12.344475,
+  "AverageCores": 0.8768415836508684,
+  "CPUPercentOf4": 21.92103959127171,
+  "MaxRSSMiB": 842.890625,
+  "PeakHeapMiB": 497.17200469970703,
+  "EndHeapMiB": 182.94327545166016,
+  "TotalAllocatedMiB": 6517.121597290039,
+  "TotalGCPauseMS": 4.615879,
+  "GCCycles": 36,
+  "PeakActiveRuns": 5000,
+  "PeakModelCalls": 5000,
+  "ModelCalls": 10000,
+  "ToolCalls": 5000,
+  "RetainedAfterGCMiB": 92.67935943603516,
+  "DatabaseMiB": 0,
+  "Samples": [
+    {
+      "Seconds": 0.100324249,
+      "HeapMiB": 64.80976867675781,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 195,
+      "CPUPercentOf4": 55.150923681472065
+    },
+    {
+      "Seconds": 0.200323833,
+      "HeapMiB": 92.11895751953125,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 451,
+      "CPUPercentOf4": 41.801173892883384
+    },
+    {
+      "Seconds": 0.300323999,
+      "HeapMiB": 57.38157653808594,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 881,
+      "CPUPercentOf4": 57.44490464145831
+    },
+    {
+      "Seconds": 0.400324332,
+      "HeapMiB": 104.45159912109375,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 1422,
+      "CPUPercentOf4": 59.10480318100541
+    },
+    {
+      "Seconds": 0.500323832,
+      "HeapMiB": 89.74197387695312,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 1915,
+      "CPUPercentOf4": 53.54276771383859
+    },
+    {
+      "Seconds": 0.600323791,
+      "HeapMiB": 127.63723754882812,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 2519,
+      "CPUPercentOf4": 65.31902678080094
+    },
+    {
+      "Seconds": 0.700323708,
+      "HeapMiB": 107.4893569946289,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 3747,
+      "CPUPercentOf4": 55.719046246808404
+    },
+    {
+      "Seconds": 0.800326749,
+      "HeapMiB": 159.0540008544922,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 19.529906095555642
+    },
+    {
+      "Seconds": 0.900328666,
+      "HeapMiB": 159.0540008544922,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.023749544721216754
+    },
+    {
+      "Seconds": 1.000333374,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04774775203584722
+    },
+    {
+      "Seconds": 1.1003294160000001,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.06325250353410457
+    },
+    {
+      "Seconds": 1.200328458,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.06750064665619308
+    },
+    {
+      "Seconds": 1.3003286250000001,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.028749951987601993
+    },
+    {
+      "Seconds": 1.400347,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.052740308968161884
+    },
+    {
+      "Seconds": 1.500328874,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04725856608774326
+    },
+    {
+      "Seconds": 1.6003286239999999,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.046000115000277994
+    },
+    {
+      "Seconds": 1.700329999,
+      "HeapMiB": 159.0547332763672,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05449925063526112
+    },
+    {
+      "Seconds": 1.800327082,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.09475276393815639
+    },
+    {
+      "Seconds": 1.900330375,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.037498765165686725
+    },
+    {
+      "Seconds": 2.000328624,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03900068290191335
+    },
+    {
+      "Seconds": 2.100327583,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04875050749276931
+    },
+    {
+      "Seconds": 2.200328624,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03124967469092466
+    },
+    {
+      "Seconds": 2.300329041,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05749976022598798
+    },
+    {
+      "Seconds": 2.400356625,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03873931414761734
+    },
+    {
+      "Seconds": 2.500331625,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05776444111024511
+    },
+    {
+      "Seconds": 2.600334458,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04749865436310001
+    },
+    {
+      "Seconds": 2.700327166,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.08100590695073259
+    },
+    {
+      "Seconds": 2.800326749,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.0277501157179756
+    },
+    {
+      "Seconds": 2.900329332,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04674879247873009
+    },
+    {
+      "Seconds": 3.000329333,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03824999961746193
+    },
+    {
+      "Seconds": 3.100328125,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.0397504801858057
+    },
+    {
+      "Seconds": 3.200327291,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.020000166801411125
+    },
+    {
+      "Seconds": 3.300329125,
+      "HeapMiB": 159.0561981201172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03449936728159693
+    },
+    {
+      "Seconds": 3.400333082,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.07049721042541233
+    },
+    {
+      "Seconds": 3.500329041,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.044251788214729686
+    },
+    {
+      "Seconds": 3.600332166,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04499859379396119
+    },
+    {
+      "Seconds": 3.7003285,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03650133813905104
+    },
+    {
+      "Seconds": 3.8003327909999998,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04649800477062017
+    },
+    {
+      "Seconds": 3.9003326659999997,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05125006406258276
+    },
+    {
+      "Seconds": 4.000333166,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.11074944625276152
+    },
+    {
+      "Seconds": 4.100328541,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04500208134627952
+    },
+    {
+      "Seconds": 4.200329458,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03024972260999759
+    },
+    {
+      "Seconds": 4.300335583,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.08474480938044775
+    },
+    {
+      "Seconds": 4.4003275,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.02650214216813632
+    },
+    {
+      "Seconds": 4.500327208,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.022750066430209787
+    },
+    {
+      "Seconds": 4.600330958,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03899853755485294
+    },
+    {
+      "Seconds": 4.700331166,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.041999912640168204
+    },
+    {
+      "Seconds": 4.8003311239999995,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.07850003297005072
+    },
+    {
+      "Seconds": 4.900327832,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.0500016460541826
+    },
+    {
+      "Seconds": 5.000369999,
+      "HeapMiB": 159.0591278076172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05072860926731856
+    },
+    {
+      "Seconds": 5.100325999,
+      "HeapMiB": 169.53179168701172,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 4805,
+      "CPUPercentOf4": 13.832586337988678
+    },
+    {
+      "Seconds": 5.200323791,
+      "HeapMiB": 222.29840850830078,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 4549,
+      "CPUPercentOf4": 36.08379673023183
+    },
+    {
+      "Seconds": 5.300323624,
+      "HeapMiB": 233.95661163330078,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 4312,
+      "CPUPercentOf4": 30.08430024078138
+    },
+    {
+      "Seconds": 5.400330416,
+      "HeapMiB": 256.47364807128906,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 3776,
+      "CPUPercentOf4": 55.728214939641305
+    },
+    {
+      "Seconds": 5.500395249,
+      "HeapMiB": 262.11549377441406,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 3158,
+      "CPUPercentOf4": 25.44175534675605
+    },
+    {
+      "Seconds": 5.600326999,
+      "HeapMiB": 259.6796188354492,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 2577,
+      "CPUPercentOf4": 11.749519046749478
+    },
+    {
+      "Seconds": 5.70032325,
+      "HeapMiB": 257.8512878417969,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 1348,
+      "CPUPercentOf4": 46.694750586199355
+    },
+    {
+      "Seconds": 5.800324083,
+      "HeapMiB": 226.6977310180664,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 0,
+      "CPUPercentOf4": 71.00815850203975
+    },
+    {
+      "Seconds": 5.900324166,
+      "HeapMiB": 340.4596176147461,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 0,
+      "CPUPercentOf4": 42.86696442041952
+    },
+    {
+      "Seconds": 6.000323874,
+      "HeapMiB": 400.8721466064453,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 0,
+      "CPUPercentOf4": 61.84368058354725
+    },
+    {
+      "Seconds": 6.100324375,
+      "HeapMiB": 273.67110443115234,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 0,
+      "CPUPercentOf4": 56.9324647683516
+    },
+    {
+      "Seconds": 6.200323916,
+      "HeapMiB": 400.7601776123047,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 3,
+      "CPUPercentOf4": 62.923538819043166
+    },
+    {
+      "Seconds": 6.3003237500000004,
+      "HeapMiB": 311.5758056640625,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 7,
+      "CPUPercentOf4": 48.04832976022742
+    },
+    {
+      "Seconds": 6.400323416,
+      "HeapMiB": 222.95399475097656,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 7,
+      "CPUPercentOf4": 62.471208653836854
+    },
+    {
+      "Seconds": 6.500324708,
+      "HeapMiB": 351.83165740966797,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 8,
+      "CPUPercentOf4": 41.75696050007023
+    },
+    {
+      "Seconds": 6.600323458,
+      "HeapMiB": 239.79630279541016,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 8,
+      "CPUPercentOf4": 59.11273890923642
+    },
+    {
+      "Seconds": 6.700323416,
+      "HeapMiB": 346.15138244628906,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 8,
+      "CPUPercentOf4": 46.16101938762826
+    },
+    {
+      "Seconds": 6.800323416,
+      "HeapMiB": 272.24945068359375,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 9,
+      "CPUPercentOf4": 69.65549999999988
+    },
+    {
+      "Seconds": 6.900323541,
+      "HeapMiB": 244.02025604248047,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 13,
+      "CPUPercentOf4": 80.50264937168825
+    },
+    {
+      "Seconds": 7.000323416,
+      "HeapMiB": 441.6430130004883,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 18,
+      "CPUPercentOf4": 68.51583564479476
+    },
+    {
+      "Seconds": 7.100324458,
+      "HeapMiB": 300.3982696533203,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 23,
+      "CPUPercentOf4": 56.24341394362668
+    },
+    {
+      "Seconds": 7.200324082,
+      "HeapMiB": 443.4709930419922,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 26,
+      "CPUPercentOf4": 61.07472964098337
+    },
+    {
+      "Seconds": 7.300325083,
+      "HeapMiB": 312.41094970703125,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 47,
+      "CPUPercentOf4": 52.06947878451742
+    },
+    {
+      "Seconds": 7.400325499,
+      "HeapMiB": 450.42359924316406,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 48,
+      "CPUPercentOf4": 62.73423902556557
+    },
+    {
+      "Seconds": 7.500324249,
+      "HeapMiB": 359.3277282714844,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 50,
+      "CPUPercentOf4": 46.17857723221546
+    },
+    {
+      "Seconds": 7.600324,
+      "HeapMiB": 221.52843475341797,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 77,
+      "CPUPercentOf4": 64.32141016031142
+    },
+    {
+      "Seconds": 7.700324291,
+      "HeapMiB": 341.4936218261719,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 87,
+      "CPUPercentOf4": 36.42889399191853
+    },
+    {
+      "Seconds": 7.800324124,
+      "HeapMiB": 188.08367156982422,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 151,
+      "CPUPercentOf4": 57.57634615249796
+    },
+    {
+      "Seconds": 7.900324166,
+      "HeapMiB": 322.6622085571289,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 260,
+      "CPUPercentOf4": 36.666984599866474
+    },
+    {
+      "Seconds": 8.000323916,
+      "HeapMiB": 289.89039611816406,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 408,
+      "CPUPercentOf4": 70.21617554043891
+    },
+    {
+      "Seconds": 8.100323666,
+      "HeapMiB": 330.7548828125,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 578,
+      "CPUPercentOf4": 82.27495568738928
+    },
+    {
+      "Seconds": 8.200323624,
+      "HeapMiB": 294.3623352050781,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 769,
+      "CPUPercentOf4": 86.8675364843652
+    },
+    {
+      "Seconds": 8.300324291,
+      "HeapMiB": 497.17200469970703,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 1180,
+      "CPUPercentOf4": 62.91058038642898
+    },
+    {
+      "Seconds": 8.400323708,
+      "HeapMiB": 318.21327209472656,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 1455,
+      "CPUPercentOf4": 71.80341861393013
+    },
+    {
+      "Seconds": 8.50032375,
+      "HeapMiB": 459.1566925048828,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 1742,
+      "CPUPercentOf4": 38.78848370883718
+    },
+    {
+      "Seconds": 8.600323999,
+      "HeapMiB": 248.05784606933594,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 2021,
+      "CPUPercentOf4": 71.84457110701784
+    },
+    {
+      "Seconds": 8.700324041,
+      "HeapMiB": 374.93062591552734,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 2511,
+      "CPUPercentOf4": 35.5029850887461
+    },
+    {
+      "Seconds": 8.800324791,
+      "HeapMiB": 473.8480987548828,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 2933,
+      "CPUPercentOf4": 61.26954047844635
+    },
+    {
+      "Seconds": 8.900327416,
+      "HeapMiB": 270.74964141845703,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 3893,
+      "CPUPercentOf4": 36.31779665783769
+    },
+    {
+      "Seconds": 9.000323916,
+      "HeapMiB": 363.59439849853516,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 4854,
+      "CPUPercentOf4": 29.680538818858963
+    },
+    {
+      "Seconds": 9.100327082,
+      "HeapMiB": 377.9168167114258,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 4.961342923882871
+    },
+    {
+      "Seconds": 9.20033675,
+      "HeapMiB": 377.9168167114258,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04049608483840567
+    },
+    {
+      "Seconds": 9.300342124,
+      "HeapMiB": 377.9168167114258,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04649750122456662
+    },
+    {
+      "Seconds": 9.400331791,
+      "HeapMiB": 377.91699981689453,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.07075731135287938
+    },
+    {
+      "Seconds": 9.500326666,
+      "HeapMiB": 377.91699981689453,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03100158883131983
+    },
+    {
+      "Seconds": 9.600329541,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04299876378577845
+    },
+    {
+      "Seconds": 9.700340291,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04499516302004811
+    },
+    {
+      "Seconds": 9.800326416,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.031504371231470485
+    },
+    {
+      "Seconds": 9.900330375,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.042748307594482636
+    },
+    {
+      "Seconds": 10.000328374,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05525110557457371
+    },
+    {
+      "Seconds": 10.100329374,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.028749712502674742
+    },
+    {
+      "Seconds": 10.200329958,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04574973282151587
+    },
+    {
+      "Seconds": 10.300350166,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.061237625101065334
+    },
+    {
+      "Seconds": 10.400328583,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.0397585810945627
+    },
+    {
+      "Seconds": 10.500333457,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.048497636224884205
+    },
+    {
+      "Seconds": 10.600331208,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.041250927733579454
+    },
+    {
+      "Seconds": 10.700328791,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.05975144419254222
+    },
+    {
+      "Seconds": 10.800327291,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.04125061875905202
+    },
+    {
+      "Seconds": 10.900328666,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03849947063233118
+    },
+    {
+      "Seconds": 11.000328457,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.03025006322264157
+    },
+    {
+      "Seconds": 11.100329332,
+      "HeapMiB": 377.9171829223633,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 5000,
+      "CPUPercentOf4": 0.02824975281483684
+    },
+    {
+      "Seconds": 11.200323707999999,
+      "HeapMiB": 378.0181198120117,
+      "Goroutines": 5002,
+      "ActiveRuns": 5000,
+      "ActiveModels": 4998,
+      "CPUPercentOf4": 0.5430305400375319
+    },
+    {
+      "Seconds": 11.30032775,
+      "HeapMiB": 379.33740234375,
+      "Goroutines": 4995,
+      "ActiveRuns": 4993,
+      "ActiveModels": 4993,
+      "CPUPercentOf4": 1.5801861288766206
+    },
+    {
+      "Seconds": 11.400328124,
+      "HeapMiB": 379.33740234375,
+      "Goroutines": 4995,
+      "ActiveRuns": 4993,
+      "ActiveModels": 4993,
+      "CPUPercentOf4": 0.029249890605278796
+    },
+    {
+      "Seconds": 11.500325083,
+      "HeapMiB": 379.3891067504883,
+      "Goroutines": 4995,
+      "ActiveRuns": 4993,
+      "ActiveModels": 4992,
+      "CPUPercentOf4": 0.15750478972046597
+    },
+    {
+      "Seconds": 11.600334,
+      "HeapMiB": 379.54027557373047,
+      "Goroutines": 4994,
+      "ActiveRuns": 4992,
+      "ActiveModels": 4992,
+      "CPUPercentOf4": 0.28597449965387434
+    },
+    {
+      "Seconds": 11.700331499,
+      "HeapMiB": 379.54027557373047,
+      "Goroutines": 4994,
+      "ActiveRuns": 4992,
+      "ActiveModels": 4992,
+      "CPUPercentOf4": 0.06775169447024483
+    },
+    {
+      "Seconds": 11.800330166,
+      "HeapMiB": 379.74314880371094,
+      "Goroutines": 4993,
+      "ActiveRuns": 4991,
+      "ActiveModels": 4991,
+      "CPUPercentOf4": 0.47800637182469286
+    },
+    {
+      "Seconds": 11.900329083,
+      "HeapMiB": 380.5546112060547,
+      "Goroutines": 4989,
+      "ActiveRuns": 4987,
+      "ActiveModels": 4987,
+      "CPUPercentOf4": 1.4027651919470367
+    },
+    {
+      "Seconds": 12.000326916,
+      "HeapMiB": 381.5689468383789,
+      "Goroutines": 4984,
+      "ActiveRuns": 4982,
+      "ActiveModels": 4982,
+      "CPUPercentOf4": 2.0335440668999514
+    },
+    {
+      "Seconds": 12.100330333,
+      "HeapMiB": 382.5832977294922,
+      "Goroutines": 4979,
+      "ActiveRuns": 4977,
+      "ActiveModels": 4977,
+      "CPUPercentOf4": 1.4781994899233326
+    },
+    {
+      "Seconds": 12.200331249,
+      "HeapMiB": 382.5832977294922,
+      "Goroutines": 4979,
+      "ActiveRuns": 4977,
+      "ActiveModels": 4977,
+      "CPUPercentOf4": 0.04024963131345212
+    },
+    {
+      "Seconds": 12.300327041,
+      "HeapMiB": 387.45216369628906,
+      "Goroutines": 4955,
+      "ActiveRuns": 4953,
+      "ActiveModels": 4953,
+      "CPUPercentOf4": 5.68473921382621
+    },
+    {
+      "Seconds": 12.400326708,
+      "HeapMiB": 387.65503692626953,
+      "Goroutines": 4954,
+      "ActiveRuns": 4952,
+      "ActiveModels": 4952,
+      "CPUPercentOf4": 0.3900012987042151
+    },
+    {
+      "Seconds": 12.500333124,
+      "HeapMiB": 388.0607681274414,
+      "Goroutines": 4952,
+      "ActiveRuns": 4950,
+      "ActiveModels": 4950,
+      "CPUPercentOf4": 0.6789564381548021
+    },
+    {
+      "Seconds": 12.600325708,
+      "HeapMiB": 393.5381622314453,
+      "Goroutines": 4925,
+      "ActiveRuns": 4923,
+      "ActiveModels": 4923,
+      "CPUPercentOf4": 5.444903794065664
+    },
+    {
+      "Seconds": 12.700325541,
+      "HeapMiB": 395.56683349609375,
+      "Goroutines": 4915,
+      "ActiveRuns": 4913,
+      "ActiveModels": 4913,
+      "CPUPercentOf4": 1.25375209376605
+    },
+    {
+      "Seconds": 12.800325665999999,
+      "HeapMiB": 402.83038330078125,
+      "Goroutines": 4912,
+      "ActiveRuns": 4910,
+      "ActiveModels": 4858,
+      "CPUPercentOf4": 32.450959436300714
+    },
+    {
+      "Seconds": 12.900324916,
+      "HeapMiB": 430.05570220947266,
+      "Goroutines": 4745,
+      "ActiveRuns": 4743,
+      "ActiveModels": 4743,
+      "CPUPercentOf4": 84.7666357497678
+    },
+    {
+      "Seconds": 13.00032375,
+      "HeapMiB": 198.5083465576172,
+      "Goroutines": 4594,
+      "ActiveRuns": 4592,
+      "ActiveModels": 4592,
+      "CPUPercentOf4": 24.378534253709667
+    },
+    {
+      "Seconds": 13.10032375,
+      "HeapMiB": 232.74192810058594,
+      "Goroutines": 4426,
+      "ActiveRuns": 4424,
+      "ActiveModels": 4423,
+      "CPUPercentOf4": 14.47149999999997
+    },
+    {
+      "Seconds": 13.200323666,
+      "HeapMiB": 271.7430191040039,
+      "Goroutines": 4233,
+      "ActiveRuns": 4231,
+      "ActiveModels": 4231,
+      "CPUPercentOf4": 16.23226363510129
+    },
+    {
+      "Seconds": 13.300323541000001,
+      "HeapMiB": 352.2174072265625,
+      "Goroutines": 3847,
+      "ActiveRuns": 3845,
+      "ActiveModels": 3822,
+      "CPUPercentOf4": 48.3173103966382
+    },
+    {
+      "Seconds": 13.400323499,
+      "HeapMiB": 193.73053741455078,
+      "Goroutines": 3548,
+      "ActiveRuns": 3546,
+      "ActiveModels": 3545,
+      "CPUPercentOf4": 22.34825938626879
+    },
+    {
+      "Seconds": 13.500323416,
+      "HeapMiB": 251.89704132080078,
+      "Goroutines": 3262,
+      "ActiveRuns": 3260,
+      "ActiveModels": 3258,
+      "CPUPercentOf4": 18.681515505657888
+    },
+    {
+      "Seconds": 13.600323708,
+      "HeapMiB": 149.0782241821289,
+      "Goroutines": 2981,
+      "ActiveRuns": 2979,
+      "ActiveModels": 2979,
+      "CPUPercentOf4": 36.8763923209344
+    },
+    {
+      "Seconds": 13.700323375,
+      "HeapMiB": 248.0781707763672,
+      "Goroutines": 2493,
+      "ActiveRuns": 2491,
+      "ActiveModels": 2491,
+      "CPUPercentOf4": 26.98158984869441
+    },
+    {
+      "Seconds": 13.80032425,
+      "HeapMiB": 199.98745727539062,
+      "Goroutines": 2073,
+      "ActiveRuns": 2071,
+      "ActiveModels": 2071,
+      "CPUPercentOf4": 38.70091136702545
+    },
+    {
+      "Seconds": 13.900323625,
+      "HeapMiB": 254.11959838867188,
+      "Goroutines": 1588,
+      "ActiveRuns": 1586,
+      "ActiveModels": 1108,
+      "CPUPercentOf4": 62.45464034150218
+    },
+    {
+      "Seconds": 14.000323333,
+      "HeapMiB": 254.7045669555664,
+      "Goroutines": 978,
+      "ActiveRuns": 976,
+      "ActiveModels": 147,
+      "CPUPercentOf4": 66.25094345275491
+    }
+  ]
+}

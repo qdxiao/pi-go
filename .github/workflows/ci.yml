@@ -1,0 +1,38 @@
+name: sdk
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:14
+        env:
+          POSTGRES_USER: pi_go_test
+          POSTGRES_PASSWORD: pi_go_ci
+          POSTGRES_DB: pi_go_contract
+        ports: ['5432:5432']
+        options: --health-cmd "pg_isready -U pi_go_test" --health-interval 5s --health-timeout 5s --health-retries 15
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: pi_go_ci
+          MYSQL_DATABASE: pi_go_contract
+        ports: ['3306:3306']
+        options: --health-cmd "mysqladmin ping -h localhost -ppi_go_ci" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      PI_GO_POSTGRES_DSN: host=127.0.0.1 port=5432 user=pi_go_test password=pi_go_ci dbname=pi_go_contract sslmode=disable
+      PI_GO_MYSQL_DSN: root:pi_go_ci@tcp(127.0.0.1:3306)/pi_go_contract?charset=utf8mb4&parseTime=true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.23.x'
+          cache: false
+      - run: go run ./tests/check
+      - run: go run ./tests/releasecheck -out releases/v1.0.0-rc.1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pi-go-local-release
+          path: releases/v1.0.0-rc.1

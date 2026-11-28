@@ -1,0 +1,12 @@
+{
+  "client_date": "2026-11-01",
+  "cpu": "Apple M1",
+  "logical_cpus": 8,
+  "physical_memory_bytes": 8589934592,
+  "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "hard_limits": false,
+  "gomaxprocs": 4,
+  "go_soft_memory_bytes": 6442450944,
+  "benchmark_sha256": "f191bde9ad0c84be17a1b6ab03b439a70d801b85b207f50799bc557c5121fa83",
+  "notes": "前几轮无TerminalCompleted字段；后续仅增加计数/worker准入和正常退出清理，核心工作负载相同。"
+}

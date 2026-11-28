@@ -1,0 +1,5 @@
+{"tenant_id":"demo","group_id":"g-001","messages":[{"id":"m1","sender_id":"bd-001","is_bd":true,"time":"2026-10-30T15:00:00+08:00","text":"洗衣液活动，满100返20"}]}
+{"tenant_id":"demo","group_id":"g-001","messages":[{"id":"m2","sender_id":"bd-001","is_bd":true,"time":"2026-10-30T15:00:02+08:00","text":"今晚8点发，30个名额"},{"id":"m3","sender_id":"bd-001","is_bd":true,"time":"2026-10-30T15:00:04+08:00","text":"需要客户提交图文"}]}
+{"tenant_id":"demo","group_id":"g-001","messages":[{"id":"m4","sender_id":"bd-001","is_bd":true,"time":"2026-10-31T15:00:00+08:00","text":"今天洗衣液跟昨天一样"},{"id":"m5","sender_id":"bd-001","is_bd":true,"time":"2026-10-31T15:00:03+08:00","text":"今天名额改成40，晚上9点发"}]}
+{"tenant_id":"demo","group_id":"g-002","glossary":{"晒双":"image_text"},"messages":[{"id":"j1","sender_id":"bd-002","is_bd":true,"time":"2026-10-31T16:00:00+08:00","text":"满200返30，今晚7点发，10个位置，晒双"}]}
+{"tenant_id":"demo","group_id":"g-003","messages":[{"id":"c1","sender_id":"customer-001","is_bd":false,"time":"2026-10-31T16:00:00+08:00","text":"听说有满100返20？是真的吗？","has_image":true}]}

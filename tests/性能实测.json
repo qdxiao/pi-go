@@ -1,0 +1,34 @@
+{
+  "Date": "2026-10-31T18:37:34Z",
+  "GoVersion": "go1.23.7",
+  "OS": "darwin",
+  "Architecture": "arm64",
+  "CPUs": 8,
+  "Results": [
+    {
+      "Name": "independent_memory_runs",
+      "Runs": 400,
+      "Concurrency": 32,
+      "DurationSeconds": 0.026922959,
+      "OperationsPerSecond": 14857.207931713598,
+      "P50Milliseconds": 1.939416,
+      "P95Milliseconds": 5.195834,
+      "AllocatedBytes": 31354360,
+      "PeakHeapBytes": 3029832,
+      "MaxModelMessages": 1
+    },
+    {
+      "Name": "long_session_with_context_trimming",
+      "Runs": 300,
+      "Concurrency": 1,
+      "DurationSeconds": 4.231909333,
+      "OperationsPerSecond": 70.88998756675394,
+      "P50Milliseconds": 11.610792,
+      "P95Milliseconds": 37.385083,
+      "AllocatedBytes": 8731050080,
+      "PeakHeapBytes": 8040352,
+      "MaxModelMessages": 25
+    }
+  ],
+  "Scope": "Synthetic in-memory SDK overhead; no network, real model, SQL latency or production throughput claim. Peak heap sampled every 10ms, whole process; TotalAlloc is workload delta."
+}

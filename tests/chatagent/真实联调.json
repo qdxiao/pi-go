@@ -1,0 +1,45 @@
+{
+  "testedAt": "2026-10-31T23:47:52.159Z",
+  "model": "deepseek-flash",
+  "status": "completed",
+  "tools": [
+    {
+      "name": "web_search",
+      "arguments": {
+        "count": 5,
+        "query": "Go 编程语言 官方文档"
+      }
+    },
+    {
+      "name": "convert_currency",
+      "arguments": {
+        "amount": "100",
+        "from": "USD",
+        "to": "CNY"
+      }
+    }
+  ],
+  "toolResults": [
+    {
+      "name": "web_search",
+      "isError": false,
+      "durationMs": 2211
+    },
+    {
+      "name": "convert_currency",
+      "isError": false,
+      "durationMs": 1174
+    }
+  ],
+  "modelRounds": 2,
+  "usage": {
+    "InputTokens": 2278,
+    "OutputTokens": 334,
+    "CachedInputTokens": 896,
+    "CacheWriteTokens": 0,
+    "ReasoningTokens": 0
+  },
+  "eventCount": 235,
+  "finalAnswer": "**Go 官方文档**\n- 官网首页：[golang.google.cn](https://golang.google.cn/)（go.dev 的中国镜像）\n- 安装指南：[go.dev/doc/install](https://go.dev/doc/install)\n- 下载页面：[go.dev/dl](https://go.dev/dl/)；国内可使用 [golang.google.cn/dl](https://golang.google.cn/dl/)\n\n其他搜索结果大多来自第三方教程站（菜鸟教程、LearnKu），属于社区内容，请注意，它们不是官方文档。\n\n**货币换算**\n100 美元约合 **665.71 人民币**（汇率 1 USD = 6.6571 CNY）。\n\n- 汇率日期：2026-10-31\n- 来源：Frankfurter（[api.frankfurter.dev](https://api.frankfurter.dev/v2/rate/USD/CNY)）\n- 说明：这是参考汇率，不是实时交易价或银行结算价，也不含手续费；实际兑换金额以银行报价为准。",
+  "credentialStored": false
+}

@@ -1,0 +1,44 @@
+{
+  "repository": "https://github.com/earendil-works/pi",
+  "commit": "bb36171aac46adee2b43030fb1e4d8fd55675121",
+  "review_date": "2026-10-31",
+  "scope": "Documentation-level behavior reference; no source compatibility or full implementation audit claimed.",
+  "documents": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/bb36171aac46adee2b43030fb1e4d8fd55675121/README.md",
+      "sha256": "69cb1e626257bd68d041f05513815e426717a843ddc0e7706802865ec7fd898c",
+      "bytes": 10635
+    },
+    {
+      "path": "packages/agent/README.md",
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/bb36171aac46adee2b43030fb1e4d8fd55675121/packages/agent/README.md",
+      "sha256": "fb0cc87eaac76a92f95ff5a123958dd87aa18dc193441f7c6a4336018f82fff6",
+      "bytes": 21449
+    },
+    {
+      "path": "packages/ai/README.md",
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/bb36171aac46adee2b43030fb1e4d8fd55675121/packages/ai/README.md",
+      "sha256": "5947baecd418cacec9c7880b5e5d896fa8dfb549f9e24c4187da6f9bf51268a3",
+      "bytes": 107561
+    },
+    {
+      "path": "packages/durable/README.md",
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/bb36171aac46adee2b43030fb1e4d8fd55675121/packages/durable/README.md",
+      "sha256": "ff861d8ed2af943c3a106f200d8c79d960488b3cb6a1f4bdf1541f41d5b7df60",
+      "bytes": 82916
+    },
+    {
+      "path": "packages/coding-agent/docs/sdk.md",
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/bb36171aac46adee2b43030fb1e4d8fd55675121/packages/coding-agent/docs/sdk.md",
+      "sha256": "d9034ccbf2219a58712d8dd4fcdf47e687d77131e71dd5d119d8a71e9bd2a2e8",
+      "bytes": 10147
+    },
+    {
+      "path": "packages/coding-agent/docs/session-format.md",
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/bb36171aac46adee2b43030fb1e4d8fd55675121/packages/coding-agent/docs/session-format.md",
+      "sha256": "4f8fc42179b332bcf71fe4c85cc95d914853ff7486d68742954a45316b512a4a",
+      "bytes": 15766
+    }
+  ]
+}
