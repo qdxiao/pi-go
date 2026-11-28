@@ -1,5 +1,5 @@
 // Command releasecheck builds a local Go module proxy and verifies real go get
-// from a clean consumer, without publishing the placeholder GitHub namespace.
+// from a clean consumer, without publishing to GitHub.
 package main
 
 import (
@@ -16,6 +16,7 @@ import (
 	"os/exec"
 	"path/filepath"
 	"regexp"
+	"runtime"
 	"strings"
 	"time"
 
@@ -42,7 +43,7 @@ func main() {
 	version := "v" + pi.Version
 	goBin := os.Getenv("PI_GO_GO")
 	if goBin == "" {
-		goBin = "go"
+		goBin = filepath.Join(runtime.GOROOT(), "bin", "go")
 	}
 	dirs := []string{"."}
 	children, e := os.ReadDir(filepath.Join(root, "adapters"))

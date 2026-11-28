@@ -3,7 +3,7 @@ module github.com/qdxiao/pi-go/adapters/gormstore
 go 1.23.7
 
 require (
-	github.com/qdxiao/pi-go v0.0.0
+	github.com/qdxiao/pi-go v1.0.0-rc.1
 	gorm.io/driver/mysql v1.6.0
 	gorm.io/driver/postgres v1.6.0
 	gorm.io/driver/sqlite v1.6.0

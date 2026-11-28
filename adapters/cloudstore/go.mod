@@ -6,7 +6,7 @@ require (
 	github.com/aliyun/alibabacloud-oss-go-sdk-v2 v1.1.0
 	github.com/aws/aws-sdk-go-v2 v1.36.3
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.78.0
-	github.com/qdxiao/pi-go v0.0.0
+	github.com/qdxiao/pi-go v1.0.0-rc.1
 )
 
 require (
