@@ -18,11 +18,25 @@ go run ./examples/basic
 
 The deterministic example calls an order-lookup tool and prints the paid order status. It needs no model account, database, or cloud service.
 
-After publication, import the runtime with:
+### Install the public release candidate
+
+From an existing Go module:
 
 ```sh
-go get github.com/qdxiao/pi-go
+go get github.com/qdxiao/pi-go@v1.0.0-rc.1
+# Optional provider adapter
+go get github.com/qdxiao/pi-go/adapters/chatcompletions@v1.0.0-rc.1
 ```
+
+### Try approval and resume
+
+From the repository checkout, run the focused tutorial test. The fake tool stays idle while approval is pending, and saving the decision does not execute it. An explicit resume runs it once in this test.
+
+```sh
+go -C tests/tutorial test -run '^TestApprovalRequiresHostDecisionAndExplicitResume$' -v
+```
+
+See the [tutorial requirements and limits](tests/tutorial/README.md). No model API key is needed.
 
 ## What it provides
 

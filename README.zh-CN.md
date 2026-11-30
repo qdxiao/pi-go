@@ -18,7 +18,21 @@ SDK 不启动 HTTP 服务、队列或 worker，不内置 shell、文件操作、
 
 ## 安装与运行
 
-开发环境 Go 1.23.7+；SQLite 参考驱动需要 CGO。推荐先克隆仓库运行 `go run ./examples/basic`，无需 API Key。发布后可通过 `go get github.com/qdxiao/pi-go` 引入。旧版本地 proxy 验证说明保留在历史文档中。
+开发环境 Go 1.23.7+；SQLite 参考驱动需要 CGO。推荐先克隆仓库运行 `go run ./examples/basic`，无需 API Key。当前候选版已打公开 tag。在你的 Go 模块中执行：
+
+```sh
+go get github.com/qdxiao/pi-go@v1.0.0-rc.1
+# 如需调用兼容 Chat Completions 的模型，再安装可选适配器
+go get github.com/qdxiao/pi-go/adapters/chatcompletions@v1.0.0-rc.1
+```
+
+想看审批与恢复？在仓库根目录运行下面的测试。等待审批时工具不执行，保存决定也不触发工具，显式恢复后才执行一次。测试不需要模型 API Key。
+
+```sh
+go -C tests/tutorial test -run '^TestApprovalRequiresHostDecisionAndExplicitResume$' -v
+```
+
+其他验证命令：
 
 ```sh
 # 在仓库根目录，全部独立模块都跑 race/test/vet/install
