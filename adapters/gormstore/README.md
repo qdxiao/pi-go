@@ -1,6 +1,16 @@
 # GORM StateStore（可选模块）
 
-核心 SDK 不依赖此模块；本模块独立依赖 GORM 与 SQLite/PostgreSQL/MySQL 驱动。当前继续使用用户确认的占位 module 路径，不代表已发布到公网。
+核心 SDK 不依赖此模块；本模块独立依赖 GORM 与 SQLite/PostgreSQL/MySQL 驱动。
+
+## 安装
+
+在自己的 Go 模块中安装公开候选版（Go 1.23.7 或更新版本）：
+
+```sh
+go get github.com/qdxiao/pi-go/adapters/gormstore@v1.0.0-rc.1
+```
+
+导入 `github.com/qdxiao/pi-go/adapters/gormstore`。SQLite 使用 `go-sqlite3`，构建时需要启用 CGO 并提供 C 编译器。下面的示例会显式迁移一个本地 SQLite 文件：
 
 ```go
 store, err := gormstore.Open("sqlite", "state.db?_busy_timeout=5000&_journal_mode=WAL")
@@ -27,6 +37,23 @@ StateAdmin 提供分页 ListRuns、终态 DeleteRun；删除要求无执行者�
 cd tests/adapters/gormstore
 go test -race ./...
 ```
+
+在仓库根目录运行下面的命令，只验证 SQLite 上的真实子进程退出和恢复，不需要模型 API 密钥或外部数据库：
+
+```sh
+go -C tests/recovery test -count=1 -run '^TestProcessDeathRemoteEffectAndResume$/^sqlite
+
+外部数据库测试通过 PI_GO_POSTGRES_DSN 与 PI_GO_MYSQL_DSN 显式启用。必须使用专门的可丢弃测试数据库：契约与恢复夹具清空 pi_go_runs/pi_go_sessions，不应配置业务数据库。SQLite 和真实子进程恢复默认本地执行，无外部凭据要求。
+
+当前已在本机临时 PostgreSQL 14.20、MySQL 5.7.24 与 SQLite 上执行共享契约；其他版本仍需在对应环境验证。依赖固定为支持 Go 1.23 的版本，不通过拉取最新驱动隐式提升 Go 最低版本。
+
+参考 GORM 官方的 [事务](https://gorm.io/docs/transactions.html)、[条件更新](https://gorm.io/docs/update.html) 与 [连接驱动](https://gorm.io/docs/connecting_to_the_database.html)；CAS 使用显式条件 Updates，避免 Save 的自动 upsert 语义。
+
+当前 Snapshot 6、Session 1、SQL Schema 2。Journal 与 Run 同文档提交；审批/预算/事件及三 SQL 真实子进程矩阵见最终 P9 记录。Open 默认静默 SQL；New 复用宿主 DB 的日志配置。参考存储为完整 JSON 文档，超长会话成本见性能实测；不是分区增量行仓库。
+ -v
+```
+
+测试覆盖工具调用前退出、远端已执行但结果未保存、结果已保存后三种情况。结果不明时默认暂停；显式重试沿用同一个 `CallID`。测试中的远端服务用该 ID 去重，业务只生效一次；这不等于 pi-go 保证外部操作恰好执行一次。
 
 外部数据库测试通过 PI_GO_POSTGRES_DSN 与 PI_GO_MYSQL_DSN 显式启用。必须使用专门的可丢弃测试数据库：契约与恢复夹具清空 pi_go_runs/pi_go_sessions，不应配置业务数据库。SQLite 和真实子进程恢复默认本地执行，无外部凭据要求。
 
