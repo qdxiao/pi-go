@@ -41,16 +41,7 @@ go test -race ./...
 在仓库根目录运行下面的命令，只验证 SQLite 上的真实子进程退出和恢复，不需要模型 API 密钥或外部数据库：
 
 ```sh
-go -C tests/recovery test -count=1 -run '^TestProcessDeathRemoteEffectAndResume$/^sqlite
-
-外部数据库测试通过 PI_GO_POSTGRES_DSN 与 PI_GO_MYSQL_DSN 显式启用。必须使用专门的可丢弃测试数据库：契约与恢复夹具清空 pi_go_runs/pi_go_sessions，不应配置业务数据库。SQLite 和真实子进程恢复默认本地执行，无外部凭据要求。
-
-当前已在本机临时 PostgreSQL 14.20、MySQL 5.7.24 与 SQLite 上执行共享契约；其他版本仍需在对应环境验证。依赖固定为支持 Go 1.23 的版本，不通过拉取最新驱动隐式提升 Go 最低版本。
-
-参考 GORM 官方的 [事务](https://gorm.io/docs/transactions.html)、[条件更新](https://gorm.io/docs/update.html) 与 [连接驱动](https://gorm.io/docs/connecting_to_the_database.html)；CAS 使用显式条件 Updates，避免 Save 的自动 upsert 语义。
-
-当前 Snapshot 6、Session 1、SQL Schema 2。Journal 与 Run 同文档提交；审批/预算/事件及三 SQL 真实子进程矩阵见最终 P9 记录。Open 默认静默 SQL；New 复用宿主 DB 的日志配置。参考存储为完整 JSON 文档，超长会话成本见性能实测；不是分区增量行仓库。
- -v
+go -C tests/recovery test -count=1 -run '^TestProcessDeathRemoteEffectAndResume$/^sqlite$' -v
 ```
 
 测试覆盖工具调用前退出、远端已执行但结果未保存、结果已保存后三种情况。结果不明时默认暂停；显式重试沿用同一个 `CallID`。测试中的远端服务用该 ID 去重，业务只生效一次；这不等于 pi-go 保证外部操作恰好执行一次。
